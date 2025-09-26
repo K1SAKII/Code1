@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1041508907091",
+    "project_id": "seaguard-c18c2",
+    "storage_bucket": "seaguard-c18c2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1041508907091:android:39f8e0e41fd76e38f4eea6",
+        "android_client_info": {
+          "package_name": "com.example.sea_guard"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1041508907091-q8jdrr3n6ootnkkkj956tc3j3iafdkf1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.sea_guard",
+            "certificate_hash": "6c794626a6d9c952ca7e84d03860cc3346e0f266"
+          }
+        },
+        {
+          "client_id": "1041508907091-atpfo37crmeavoh3gslln6m274tr3ut9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCsvJrhGvkq68yIanGS5B-5SrO5d_mO3Oo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1041508907091-atpfo37crmeavoh3gslln6m274tr3ut9.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
